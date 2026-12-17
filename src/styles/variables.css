@@ -1,0 +1,35 @@
+
+:root {
+  font-family: "Inter", "Segoe UI", sans-serif;
+
+  --color-bg: #0b0e14;
+  --color-surface: #121722;
+  --color-surface-hover: #1a2230;
+  --color-text: #f1f5f9;
+  --color-text-muted: #94a3b8;
+  --color-border: #273244;
+  --color-accent: #5eead4;
+  --color-accent-hover: #2dd4bf;
+
+  --font-mono: "JetBrains Mono", monospace;
+
+  --container-width: 1120px;
+  --navbar-height: 76px;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --transition: 200ms ease;
+}
+
+:root[data-theme="light"] {
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f1f5f9;
+  --color-text: #0f172a;
+  --color-text-muted: #64748b;
+  --color-border: #e2e8f0;
+  --color-accent: #0d9488;
+  --color-accent-hover: #0f766e;
+}
