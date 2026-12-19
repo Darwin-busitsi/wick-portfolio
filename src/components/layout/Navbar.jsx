@@ -10,6 +10,8 @@ const navLinks = [
   { label: "Experience", href: "#experience" },
   { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },
+  { label: "Certifications", href: "#certifications" },
+  { label: "CV", href: "#cv" },
 ];
 
 function Navbar({ theme, onToggleTheme }) {

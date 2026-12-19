@@ -5,6 +5,8 @@ import Navbar from "./components/layout/Navbar";
 import Projects from "./components/sections/Projects";
 import Experience from "./components/sections/Experience";
 import Education from "./components/sections/Education";
+import Certifications from "./components/sections/Certifications";
+import CV from "./components/sections/CV";
 
 function App() {
   const [theme, setTheme] = useState("dark");
@@ -58,6 +60,8 @@ function App() {
                 <Projects />
                 <Experience />
                 <Education />
+                <Certifications />
+                <CV />
       </main>
     </>
   );

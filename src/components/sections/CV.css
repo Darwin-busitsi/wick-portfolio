@@ -1,0 +1,110 @@
+
+.cv-card {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: center;
+  gap: 40px;
+  max-width: 1000px;
+  padding: 48px;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.cv-content .section-heading {
+  margin-bottom: 18px;
+}
+
+.cv-description {
+  max-width: 500px;
+  margin-bottom: 28px;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.cv-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 20px;
+  color: var(--color-bg);
+  background: var(--color-accent);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity var(--transition),
+    transform var(--transition);
+}
+
+.cv-download:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.cv-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cv-document {
+  width: 190px;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 22px;
+  color: var(--color-accent);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  transform: rotate(4deg);
+}
+
+.cv-document > span:first-of-type {
+  margin-top: 15px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+}
+
+.cv-document-lines {
+  width: 100%;
+  display: grid;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.cv-document-lines i {
+  display: block;
+  height: 5px;
+  background: var(--color-border);
+  border-radius: 5px;
+}
+
+.cv-document-lines i:nth-child(2),
+.cv-document-lines i:nth-child(4) {
+  width: 75%;
+}
+
+.cv-document-footer {
+  margin-top: auto;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 700px) {
+  .cv-card {
+    grid-template-columns: 1fr;
+    padding: 30px 24px;
+  }
+
+  .cv-visual {
+    padding: 20px 0;
+  }
+}
