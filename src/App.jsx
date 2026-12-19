@@ -3,6 +3,8 @@ import About from "./components/sections/About";
 import { useEffect, useState } from "react";
 import Navbar from "./components/layout/Navbar";
 import Projects from "./components/sections/Projects";
+import Experience from "./components/sections/Experience";
+import Education from "./components/sections/Education";
 
 function App() {
   const [theme, setTheme] = useState("dark");
@@ -51,22 +53,11 @@ function App() {
             </div>
           </div>
         </section>
-<About />
-<Skills />
-
-        <Projects />
-
-        <section id="experience" className="section">
-          <div className="container">
-            <h2 className="section-heading">Experience</h2>
-          </div>
-        </section>
-
-        <section id="contact" className="section">
-          <div className="container">
-            <h2 className="section-heading">Contact</h2>
-          </div>
-        </section>
+                <About />
+                <Skills />
+                <Projects />
+                <Experience />
+                <Education />
       </main>
     </>
   );

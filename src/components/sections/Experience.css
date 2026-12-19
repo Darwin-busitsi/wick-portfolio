@@ -1,0 +1,146 @@
+
+.experience-header {
+  margin-bottom: 48px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+}
+
+.timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 20px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: 23px;
+  top: 48px;
+  bottom: 0;
+  width: 1px;
+  background: var(--color-border);
+}
+
+.timeline-marker {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  color: var(--color-accent);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.experience-card {
+  padding: 30px;
+  margin-bottom: 30px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.experience-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.experience-type {
+  color: var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+}
+
+.experience-card h3 {
+  font-size: 1.4rem;
+  margin: 8px 0 4px;
+}
+
+.experience-card h4 {
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.experience-date,
+.experience-location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+}
+
+.experience-date {
+  white-space: nowrap;
+}
+
+.experience-summary {
+  color: var(--color-text-muted);
+  margin: 22px 0;
+  font-size: 0.95rem;
+}
+
+.experience-card h5 {
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+.responsibility-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+}
+
+.responsibility-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.responsibility-dot {
+  width: 6px;
+  height: 6px;
+  margin-top: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .timeline-item {
+    grid-template-columns: 36px 1fr;
+    gap: 12px;
+  }
+
+  .timeline-item::before {
+    left: 17px;
+  }
+
+  .timeline-marker {
+    width: 36px;
+    height: 36px;
+  }
+
+  .experience-card {
+    padding: 22px;
+  }
+
+  .experience-card-top {
+    flex-direction: column;
+  }
+
+  .responsibility-list {
+    grid-template-columns: 1fr;
+  }
+}
