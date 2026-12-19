@@ -7,6 +7,8 @@ import Experience from "./components/sections/Experience";
 import Education from "./components/sections/Education";
 import Certifications from "./components/sections/Certifications";
 import CV from "./components/sections/CV";
+import Contact from "./components/sections/Contact";
+import Footer from "./components/layout/Footer";
 
 function App() {
   const [theme, setTheme] = useState("dark");
@@ -62,7 +64,11 @@ function App() {
                 <Education />
                 <Certifications />
                 <CV />
+                <Certifications />
+                <CV />
+                <Contact />
       </main>
+       <Footer />
     </>
   );
 }
