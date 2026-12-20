@@ -41,7 +41,7 @@ function CV() {
                 <i />
                 <i />
               </div>
-              <span className="cv-document-footer">WICK DWITH</span>
+              <span className="cv-document-footer">DARWIN</span>
             </div>
           </div>
         </div>

@@ -8,7 +8,7 @@ function Footer() {
       <div className="container">
         <div className="footer-content">
           <a href="#home" className="footer-logo">
-            WICK<span>.</span>
+            DARWIN<span>.</span>
           </a>
 
           <p className="footer-text">
@@ -33,7 +33,7 @@ function Footer() {
 
         <div className="footer-bottom">
           <p>
-            © {new Date().getFullYear()} WICK DWITH. All rights reserved.
+            © {new Date().getFullYear()} DARWIN. All rights reserved.
           </p>
 
           <p>Designed & built with React.</p>
